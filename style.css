@@ -1,0 +1,314 @@
+/* Rect style */
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+
+}
+
+img {
+    width: 100%;
+}
+
+.writing_model {
+    writing-mode: vertical-rl;
+    transform: rotate();
+    position: relative;
+    font-size: 80px;
+    color: #dfdede;
+    align-items: left;
+    padding: 20px 0px;
+}
+
+/* common style */
+.common_btn {
+    background-color: #FD6E0A;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 22px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.outline_btn {
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 22px;
+    color: #FD6E0A;
+    border: 1px solid #FD6E0A;
+    cursor: pointer;
+}
+
+.contenar {
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+
+header {
+    /* max-width: 1240px; */
+    /* padding: 0 80px;
+    margin: 0 auto; */
+    background: #FFF8F3;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 32px;
+}
+
+.logo_r {
+    color: #FD6E0A;
+
+}
+
+nav {
+
+    display: flex;
+    justify-content: space-between;
+
+    padding: 12px 0;
+}
+
+ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 10px;
+    align-items: center;
+}
+
+ul li a {
+    text-decoration: none;
+}
+
+/* hero style */
+.hero_prent_root {
+    background: #FFF8F3;
+}
+
+.hero_prent img {
+    width: 100%;
+    height: auto;
+}
+
+.hero_prent {
+    display: flex;
+    justify-content: space-around;
+    justify-content: center;
+
+
+}
+
+.hero_left h2 {
+    font-weight: 400;
+    font-family: 40px;
+    margin-bottom: 13px;
+}
+
+.hero_left_p p {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.hero_left_button_prent {
+    margin-top: 12px;
+}
+
+/* About us css */
+.About_prent {
+    background: #FFF8F3;
+    ;
+    margin: 70px auto;
+    border-radius: 20px;
+    text-align: center;
+    padding: 75px;
+    text-align: center;
+}
+
+.About_prent p {
+    margin: 10px 0;
+    color: #757575;
+}
+
+.About_box_prent {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.About_box_prent .box {
+    background: #FFF8F3;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+/* what_i_do_parent */
+.what_i_do_parent {
+    margin: 60px auto;
+    text-align: center;
+}
+
+.what_i_do_car_parent {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.what_i_do_car_parent .wht_i_do_card {
+    border: 1px solid;
+    padding: 8px;
+    border-radius: 10px;
+    text-align: left;
+
+}
+
+.what_i_do_car_parent .wht_i_do_card h2 {
+    margin: 10px;
+}
+
+.what_i_do_car_parent .wht_i_do_card img {
+    width: 50px;
+}
+
+.what_i_do_car_parent .wht_i_do_card p {
+    color: #757575;
+
+    font-size: 15px;
+}
+
+/* my_amzin_prent */
+
+.my_amzin_prent {
+    text-align: center;
+}
+
+.glerry {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    grid-auto-rows: 250px;
+    grid-template-areas: "one tow three"
+        "fore tow six"
+        "four five six"
+    ;
+
+}
+
+.glerry img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.box_1 {
+    grid-area: one;
+}
+
+.box_2 {
+    grid-area: tow;
+}
+
+.box_3 {
+    grid-area: three;
+}
+
+.box_4 {
+    grid-area: fore;
+}
+
+.box_5 {
+    grid-area: five;
+}
+
+.box_6 {
+    grid-area: six;
+}
+
+/* footer */
+
+.footer {
+    background: #FFF8F3;
+    padding: 80px 10%;
+    margin-top: 80px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.footer-left,
+.footer-right {
+    flex: 1;
+    min-width: 300px;
+}
+
+.footer-left h2,
+.footer-right h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.footer-left p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icons img {
+    width: 40px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.15);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.contact-form textarea {
+    resize: none;
+}
+
+.common_btn {
+    padding: 15px 35px;
+    border: none;
+    border-radius: 8px;
+    background: #FD6E0A;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.common_btn:hover {
+    background: #e85f00;
+}
